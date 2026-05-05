@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakhla Tour Excursions | Premium Adventures</title>
+  <link rel="stylesheet" href="/style.css" />
+  <style>
+    /* Inline styles for initial load to prevent FOUC */
+    body { background-color: #FAFAFA; color: #0B3D91; margin: 0; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+    #app { opacity: 0; transition: opacity 0.5s ease; }
+  </style>
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring">
+    <span class="cursor-text"></span>
+  </div>
+
+  <header id="site-header">
+    <div class="container nav">
+      <a href="/" class="logo magnetic" data-cursor="Click">DAKHLA TOURS</a>
+      <div class="nav-links">
+        <a href="/" class="magnetic" data-cursor="View">Home</a>
+        <a href="/tours" class="magnetic" data-cursor="Explore">Tours</a>
+        <a href="/about" class="magnetic" data-cursor="View">About</a>
+        <a href="/gallery" class="magnetic" data-cursor="View">Gallery</a>
+        <a href="/reviews" class="magnetic" data-cursor="View">Reviews</a>
+        <a href="/blog" class="magnetic" data-cursor="View">Blog</a>
+        <a href="/contact" class="btn btn-primary magnetic" data-cursor="Book">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Content injected here via router -->
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="logo">DAKHLA TOURS</div>
+      <div>&copy; 2026 Premium Desert & Lagoon Adventures.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
